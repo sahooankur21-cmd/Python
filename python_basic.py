@@ -446,4 +446,124 @@
 
 ##Dictionary------------------------------------------------------------
 
+# dict={
+#     "key" : "values",
+#     "name" : "Ankurjyoti",
+#     "age" : 21,
+#     "subjects" : ["mathematics", "physics", "english"],
+#     "tup" : ("mathematics", "physics", 34,56,)
+# }
+# print(dict)
+# print(dict["name"])
+# print(dict["subjects"])
+# print(dict["tup"])
 
+# dict["surname"]="sahoo" #Add new keys and values
+# print(dict)
+
+##Nested Dictionaries------------------------------------------------------
+
+# student={
+#     "name" : "Ankurjyoti",
+#     "subject" : {
+#         "physics" : 97,
+#         "mathematics" : 98,
+#         "english" : 95
+#     }
+# }
+# print(student)
+# print(student["subject"])
+# print(student["subject"]["english"])
+
+#Dictionary Methods---------------------------------------------------------
+
+# student={
+#     "name" : "Ankurjyoti",
+#     "subject" : {
+#         "physics" : 97,
+#         "mathematics" : 98,
+#         "english" : 95
+#     },
+#     "price" :25
+# }
+# print(student.keys()) #Print keys
+# print(student.values()) #Print values
+# print(student.items()) #Print keys and values
+# print(student.get("names")) #For wrong keys give None values and execute the next code
+# student.update({"city" : "Digha"}) #Add new keys and values and can update the new key's value
+# print(student)
+
+##Set----------------------------------------------------------------------
+
+# set={1,2,3,4,5}
+# print(type(set))
+# set1={1,2,3,2,4,2,4} #Ignored duplicate values
+# print(set)
+# print(set1)
+
+# a={"Ankur",3,4,"Sahoo"} #Did not print the index wise values
+# print(a)
+
+#Empty Set-----------------------------------------------------------------
+# a=set()
+# print(type(a))
+
+##Set Methods---------------------------------------------------------------
+
+# set={2,"Ankur",60,"Sahoo"}
+# print(set)
+# set.add(1) #Add
+# set.remove(2) #Remove
+# set.add((1,2,3,4)) #can add tuple
+# #set.add([1,2,3,3]) #Can not add list
+# print(set)
+# set.clear()#Empty the set
+# set.pop() #Remove random elements
+# print(set)
+
+#Union Methods--------------------------------------------------------------
+
+# set1={1,2,3,4}
+# set2={1,4,3,7}
+# print(set1.union(set2))
+
+#Intersection Methods-------------------------------------------------------
+
+# set1={1,2,3,4}
+# set2={1,4,3,7}
+# print(set1.intersection(set2))
+
+##Practice------------------------------------------------------------------
+
+#Store the following word meanings in a python dictionary : table"a piece of furniture", "list of facts & figure". cat: "a small animal"
+
+# dict={
+#     "table" : ["a piece of furniture","list of facts and figure"],
+#     "cat" : "a small animal"
+# }
+# print(dict)
+# print(type(dict))
+
+#You are given a list of subjects for students.Assume one classroom is required for 1 subject. How many classrooms are needed by all students.  "python","java","c++","python","javascript","java","python","java","c++","c" 
+
+# set={"python","java","c++","python","javascript","java","python","java","c++","c"}
+# print(len(set))
+
+#WAP to enter marks of 3 subjects from the user and store them in a dictionary.Start with an empty dictionary & add one by one . Use subject name as key and marks as value.
+
+# a=int(input("Enter mathematics mark :"))
+# b=int(input("Enter physics mark :"))
+# c=int(input("Enter english mark :"))
+# dict={}
+# dict.update({"mathematics" : a})
+# dict.update({"physics" : b})
+# dict.update({"english" : c})
+# print(dict)
+
+#Figure out a way to store 9 & 9.0 as separate values in the set.
+
+# set={9,"9.0"}
+# print(set)
+#or
+# set={("int",9),("float",9.0)}
+# print(set)

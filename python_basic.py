@@ -567,3 +567,303 @@
 #or
 # set={("int",9),("float",9.0)}
 # print(set)
+
+##Loops---------------------------------------------------------------
+
+#While Loops----------------------------------------------------------
+
+#Print Hello 5 times.
+
+# count=1
+# while count<=5:
+#     print("Hello")
+#     count+=1
+
+#Print numbers from 1 to 5.
+
+# i=1
+# while i<=5 :
+#     print(i)
+#     i+=1
+
+#Print 5 to 1.
+
+# i=5
+# while i>=1 :
+#     print(i)
+#     i-=1
+
+#Print number from 1 to 100.
+
+# i=1
+# while i<=100:
+#     print(i)
+#     i+=1
+
+#Print number from 100 to 1.
+
+# i=100
+# while i>=1:
+#     print(i)
+#     i-=1
+
+#Print the multiplication table of  a number n.
+
+# a=int(input("Enter a number :"))
+# i=1
+# while i<=10:
+#     print(a*i)
+#     i+=1
+
+#Print the elements of the following list using a loop: [1,4,,9,16,25,36,49,64,81,100]
+
+# list=[1,4,9,16,25,36,49,64,81,100]
+# i=0
+# while i<len(list):
+#     print(list[i])
+#     i+=1
+
+#Search for a number x in this tuple using loop: (1,4,9,16,25,36,49,64,81,100)
+
+# tup=(1,4,9,16,25,36,49,64,81,100)
+# a=int(input("Enter the value you want to find :(1,4,9,16,25,36,49,64,81,100)"))
+# i=0
+# while i<len(tup):
+#     if(tup[i]==a):
+#         print("Found at position",i+1)
+#         break
+#     else:
+#         print("finding..")
+#     i+=1
+
+#Print 1 to 5 without 3 with the help of continue.
+
+# i=1
+# while i<=5:
+#     if(i==3):
+#         i+=1
+#         continue
+#     print(i)
+#     i+=1
+
+#For Loops--------------------------------------------------------------
+
+# list=[1,2,3,4,6,5,3]
+# for val in list:
+#     print(val)
+
+# tup=(1,2,3,5,4,6,7)
+# for num in tup:
+#     print(num)
+
+# str="ankurjyoti"
+# for char in str:
+#     if(char=="o"):
+#         print("o found")
+#         break
+#     print(char)
+# else:
+#     print("o not found")
+
+##Practice--------------------------------------------------------------
+
+#Print the elements of the following list using a for loop :[1,4,9,16,25,36,49,64,81,100]
+
+# list=[1,4,9,16,25,36,49,64,81,100]
+# for i in list:
+#     print(i)
+
+#Search for a number x in this tuple using loop :[1,4,9,16,25,36,49,64,81,100]
+
+# tup=(1,4,9,16,25,36,49,64,81,100)
+# a=int(input("Enter a number to found:"))
+# idx=0
+# for i in tup:
+#     if(a==i):
+#         print(a," Found at the position",idx+1)
+#     idx+=1
+# else:
+#      print("Not Found!")
+
+##Range-----------------------------------------------------------------
+
+# seq=range(5)
+# for i in seq:
+#     print(i)
+# #or
+# for i in range(5): #range(stop)
+#     print(i)
+
+# for i in range(2,10): #range(start,stop)
+#     print(i)
+
+# for i in range(2,10,2): #range(start,stop,step)
+#     print(i)
+
+#Pass Statement---------------------------------------------------------
+
+# for i in range(10): #for null and nest execution
+#     pass
+
+##Practice--------------------------------------------------------------
+
+#Print 1 to 10 even numbers
+
+# for i in range(2,11,2):
+#     print(i)
+
+#Print numbers from 1 to 100 using for & range
+
+# for i in range(1,101):
+#     print(i)
+
+#Print number from 100 to 1 using for & range
+
+# for i in range(100,0,-1):
+#     print(i)
+
+#Print the multiplication table of a number n.
+
+# a=int(input("Enter a number:"))
+# for i in range(1,11):
+#     print(a*i)
+
+#WAP to find the sum of first n numbers(using while)
+
+# n=int(input("Enter any number:"))
+# i=1
+# sum=0
+# while n>=i:
+#     sum+=i
+#     i+=1
+# print(sum)
+
+#WAP to find the factorial of first n numbers(using for)
+
+# n=int(input("Enter any number:"))
+# fact=1
+# for i in range(1,n+1):
+#     fact*=i
+# print(fact)
+
+##Function Definition-------------------------------------------------------
+
+# def calc_sum(a,b): # a,b=parameter
+#     sum=a+b
+#     print(sum)
+#     return sum
+# calc_sum(1,2) #1,2=argument
+# calc_sum(12,22)
+# calc_sum(81,12)
+
+# def calc_sum(a,b): 
+#     return a+b
+# sum=calc_sum(1,2) #function call
+# print(sum)
+
+# def  print_hello():
+#     print("hello")
+# print_hello()
+
+#Average of three numbers---------------------------------------------------
+
+# def average(a,b,c):
+#     return (a+b+c)/3
+# avg=average(3,3,3)
+# print(avg)
+
+# print("Ankurjyoti",end=" ") #connect 2 line in 1
+# print("Sahoo")
+
+##Default Parameter---------------------------------------------------------
+
+# def calc_mul(a=1,b=2):
+#     return a*b
+# mul=calc_mul()
+# print(mul)
+
+##Practices-----------------------------------------------------------------
+
+#WAF to print the length of a list.(list is the parameter)
+
+# cities=["kolkata","mumbai","chennai","digha"]
+# heroes=["thor","ironman","hulk","ankur"]
+# def print_len(list):
+#     print(list)
+# print(len(cities))
+# print(len(heroes))
+
+#WAF to print the elements of a list in a single line. (list is the parameter)
+
+# num=[1,4,5,7,2,9,4,3,5,8,]
+# name=["ram","shyam","jadu","modhu"]
+# def print_ele(list):
+#     for item in list:
+#         print(item,end=" ")
+# print_ele(num)
+# print("\n")
+# print_ele(name)
+
+#WAF to find the factorial of n.
+
+# num=int(input("Enter number:"))
+# def fact_num(n):
+#     fact=1
+#     for i in range(1, n+1):
+#         fact*=i
+#     print(fact)
+# fact_num(num)
+
+#WAF to convert USD to INR
+
+# num=int(input("Enter number:"))
+# def convt_usd(n):
+#     print(num*80)
+# convt_usd(num)
+
+##WAF input number and return ODD EVEN in string
+
+# def return_val(odd_even):
+#     if n%2==0:
+#         return "EVEN"
+#     else:
+#         return "ODD"
+# n=int(input("Enter number:"))
+# print(return_val(n))
+
+##Recursive Function--------------------------------------------------------
+
+# def show(reverse_num):
+#     if reverse_num==0: #Base case
+#         return
+#     print(reverse_num)
+#     show(reverse_num-1) 
+# n=int(input("Enter number:"))
+# show(n)
+
+#Recursion in factorial-----------------------------------------------------
+
+# def fact(n):
+#     if n==0 or n==1:
+#         return 1
+#     return fact(n-1)*n
+# print(fact(4))
+
+#Write a recursive function to calculate the sum of first n natural numbers.
+
+# num=int(input("Enter number:"))
+# def sum(n):
+#     if n==0:
+#         return 0
+#     return sum(n-1)+n
+# print(sum(num))
+
+#Write a recursive function to print all elements in a list.Hint: use list & index as parameter ( I can't understand that!!!!!!!!)
+
+# a=[9,1,4,3,6,8,5,2,7]
+# def list_ele(list,index=0):
+#     if (index==len(list)):
+#         return
+#     print(list[index])
+#     list_ele(list,index+1)
+# list_ele(a)
